@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.spec
+*.zip
+
+# Virtual environments
+.venv/
+.venv_test/
+.venv_build/
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project data
+Projectes/
+gas_canonades.db
+logs/
+*.log
+
+# Backups
+*backup*
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+_autosave/
+__pycache__/
+
+# Backup copies
+Copia*/
+_autosave/
+
+# Windows batch files
+*.bat
+*.zip
